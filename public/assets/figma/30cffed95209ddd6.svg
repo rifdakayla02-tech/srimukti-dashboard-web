@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="cuaca/sun">
+<path id="Vector" d="M18 26C22.4183 26 26 22.4183 26 18C26 13.5817 22.4183 10 18 10C13.5817 10 10 13.5817 10 18C10 22.4183 13.5817 26 18 26Z" fill="#F5B93A"/>
+<g id="Vector_2">
+<path d="M18 3V6ZM18 30V33ZM3 18H6ZM30 18H33ZM7.5 7.5L9.5 9.5ZM26.5 26.5L28.5 28.5ZM28.5 7.5L26.5 9.5ZM9.5 26.5L7.5 28.5Z" fill="black"/>
+<path d="M18 3V6M18 30V33M3 18H6M30 18H33M7.5 7.5L9.5 9.5M26.5 26.5L28.5 28.5M28.5 7.5L26.5 9.5M9.5 26.5L7.5 28.5" stroke-width="2" stroke-linecap="round" stroke="#F5B93A"/>
+</g>
+</g>
+</svg>

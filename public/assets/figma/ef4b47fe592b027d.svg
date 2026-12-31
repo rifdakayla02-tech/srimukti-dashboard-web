@@ -1,0 +1,40 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="500" height="360" viewBox="0 0 500 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Tampilan kamera lahan" clip-path="url(#clip0_0_63)">
+<path id="Vector" d="M500 0H0V360H500V0Z" fill="url(#paint0_linear_0_63)"/>
+<path id="Vector_2" d="M0 144C100 104 175 134 250 114C325 94 425 94 500 132V144H0Z" fill="#B6D8C0"/>
+<path id="Vector_3" d="M60 156C80.9868 156 98 148.837 98 140C98 131.163 80.9868 124 60 124C39.0132 124 22 131.163 22 140C22 148.837 39.0132 156 60 156Z" fill="#5DA874"/>
+<path id="Vector_4" d="M430 156C455.405 156 476 147.941 476 138C476 128.059 455.405 120 430 120C404.595 120 384 128.059 384 138C384 147.941 404.595 156 430 156Z" fill="#5DA874"/>
+<path id="Vector_5" d="M500 144H0V360H500V144Z" fill="url(#paint1_linear_0_63)"/>
+<path id="Vector_6" d="M250 144L-515 360H-430L250 144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_7" d="M250 144L-430 360H-345L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+<path id="Vector_8" d="M250 144L-345 360H-260L250 144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_9" d="M250 144L-260 360H-175L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+<path id="Vector_10" d="M250 144L-175 360H-90L250 144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_11" d="M250 144L-90 360H-5L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+<path id="Vector_12" d="M250 144L-5 360H80L250 144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_13" d="M250 144L80 360H165L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+<path id="Vector_14" d="M250 144L165 360H250V144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_15" d="M250 144V360H335L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+<path id="Vector_16" d="M250 144L335 360H420L250 144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_17" d="M250 144L420 360H505L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+<path id="Vector_18" d="M250 144L505 360H590L250 144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_19" d="M250 144L590 360H675L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+<path id="Vector_20" d="M250 144L675 360H760L250 144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_21" d="M250 144L760 360H845L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+<path id="Vector_22" d="M250 144L845 360H930L250 144Z" fill="#3E9C5B" fill-opacity="0.55"/>
+<path id="Vector_23" d="M250 144L930 360H1015L250 144Z" fill="#2B8648" fill-opacity="0.55"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_63" x1="0" y1="0" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CFE3D8"/>
+<stop offset="1" stop-color="#EEF6F0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_63" x1="0" y1="144" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8BCB97"/>
+<stop offset="1" stop-color="#2F8A4C"/>
+</linearGradient>
+<clipPath id="clip0_0_63">
+<rect width="500" height="360" fill="white"/>
+</clipPath>
+</defs>
+</svg>
